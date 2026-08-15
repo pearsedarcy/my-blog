@@ -10,7 +10,7 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "tailwindcss": "^3.4.14"
+    "tailwindcss": "^4.3.3"
   },
   "dependencies": {
     "daisyui": "^4.12.14",
